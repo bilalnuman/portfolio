@@ -4,6 +4,7 @@ import { BASIC_INFO } from '../data/portfolio';
 interface NavbarProps {
   activeSection: string;
   onOpenProjects: () => void;
+  onOpenResume: () => void;
 }
 
 const NAV_LINKS = [
@@ -14,7 +15,7 @@ const NAV_LINKS = [
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
-export default function Navbar({ activeSection, onOpenProjects }: NavbarProps) {
+export default function Navbar({ activeSection, onOpenProjects, onOpenResume }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleLinkClick = (id: string) => {
@@ -51,11 +52,9 @@ export default function Navbar({ activeSection, onOpenProjects }: NavbarProps) {
         </div>
 
         <div className="hidden md:flex items-center gap-2 shrink-0">
-          <a
-            href={BASIC_INFO.cvLink}
-            download
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={onOpenResume}
             className="btn-primary text-sm py-2.5 px-5 whitespace-nowrap shrink-0"
           >
             <svg
@@ -70,11 +69,16 @@ export default function Navbar({ activeSection, onOpenProjects }: NavbarProps) {
               <path
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+              />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
               />
             </svg>
             My Resume
-          </a>
+          </button>
         </div>
 
         <button
@@ -120,12 +124,12 @@ export default function Navbar({ activeSection, onOpenProjects }: NavbarProps) {
               {link.label}
             </a>
           ))}
-          <a
-            href={BASIC_INFO.cvLink}
-            download
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => setMobileOpen(false)}
+          <button
+            type="button"
+            onClick={() => {
+              setMobileOpen(false);
+              onOpenResume();
+            }}
             className="btn-primary text-sm py-2.5 px-5 justify-center mt-2"
           >
             <svg
@@ -140,11 +144,16 @@ export default function Navbar({ activeSection, onOpenProjects }: NavbarProps) {
               <path
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+              />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
               />
             </svg>
             My Resume
-          </a>
+          </button>
         </div>
       )}
     </nav>

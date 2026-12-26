@@ -6,6 +6,7 @@ import Hero from './components/Hero';
 import Navbar from './components/Navbar';
 import ProjectsModal from './components/ProjectsModal';
 import RemoteWork from './components/RemoteWork';
+import ResumeModal from './components/ResumeModal';
 import SelectedWork from './components/SelectedWork';
 import TechnicalToolkit from './components/TechnicalToolkit';
 import WorkHistory from './components/WorkHistory';
@@ -15,6 +16,7 @@ const SECTION_IDS = ['home', 'about', 'skills', 'projects', 'experience', 'conta
 export default function App() {
   const [activeSection, setActiveSection] = useState('home');
   const [projectsOpen, setProjectsOpen] = useState(false);
+  const [resumeOpen, setResumeOpen] = useState(false);
 
   const openProjects = useCallback(() => {
     setProjectsOpen(true);
@@ -22,6 +24,14 @@ export default function App() {
 
   const closeProjects = useCallback(() => {
     setProjectsOpen(false);
+  }, []);
+
+  const openResume = useCallback(() => {
+    setResumeOpen(true);
+  }, []);
+
+  const closeResume = useCallback(() => {
+    setResumeOpen(false);
   }, []);
 
   useEffect(() => {
@@ -48,11 +58,15 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-bg text-text relative">
-      <Navbar activeSection={activeSection} onOpenProjects={openProjects} />
+      <Navbar
+        activeSection={activeSection}
+        onOpenProjects={openProjects}
+        onOpenResume={openResume}
+      />
 
       <main className="relative z-10">
         <Hero onOpenProjects={openProjects} />
-        <About />
+        <About onOpenResume={openResume} />
         <TechnicalToolkit />
         <SelectedWork onOpenProjects={openProjects} />
         <WorkHistory />
@@ -62,6 +76,7 @@ export default function App() {
 
       <Footer />
       <ProjectsModal isOpen={projectsOpen} onClose={closeProjects} />
+      <ResumeModal isOpen={resumeOpen} onClose={closeResume} />
     </div>
   );
 }

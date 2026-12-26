@@ -28,8 +28,8 @@ export const WORK_HISTORY: WorkHistoryItem[] = [
   {
     jobTitle: 'Senior Full-Stack',
     company: 'Digimark',
-    city: 'Remote',
-    from: '2025',
+    city: 'Lahore, Pakistan (On-site)',
+    from: '2024',
     to: 'Present',
     history:
       'Architect and ship end-to-end SaaS platforms for international clients across Next.js, React, TypeScript, and Node.js, spanning an AI voice-agent product and an enterprise operations suite with RBAC, analytics pipelines, API integrations, and scalable UI systems.',
@@ -49,7 +49,7 @@ export const WORK_HISTORY: WorkHistoryItem[] = [
     company: 'Zweidevs',
     city: 'Lahore, Pakistan',
     from: '2023',
-    to: '2025',
+    to: '2024',
     history:
       'Built scalable frontends for SaaS products with React, Next.js, and TypeScript — owning UI architecture, state management, and REST/AI API integration. Engineered complex, data-heavy interfaces: dashboards, marketplace integrations, and analytics views using Redux Toolkit, RTK Query, and TanStack Query.',
     tags: [
