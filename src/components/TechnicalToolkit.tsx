@@ -10,55 +10,73 @@ interface ToolkitGroup {
 
 const TOOLKIT_GROUPS: ToolkitGroup[] = [
   {
-    title: 'Backend',
-    subtitle: 'Core strength',
+    title: 'Core',
+    subtitle: 'Full-stack JavaScript',
     iconBg: 'rgba(0,212,170,0.1)',
     iconBorder: '1px solid rgba(0,212,170,0.2)',
     iconColor: '#00D4AA',
     icon: 'backend',
     skills: [
-      'Laravel',
-      'PHP 8.x',
-      'REST APIs',
-      'Sanctum',
-      'Service Pattern',
-      'Queues/Jobs',
-      'MySQL',
-      'Redis',
+      'Node.js',
+      'React.js',
+      'Next.js',
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'HTML5',
+      'CSS3/SCSS',
     ],
   },
   {
-    title: 'Frontend',
-    subtitle: 'Full-stack capable',
+    title: 'State & Data',
+    subtitle: 'Queries & forms',
     iconBg: 'rgba(245,166,35,0.1)',
     iconBorder: '1px solid rgba(245,166,35,0.2)',
     iconColor: '#F5A623',
     icon: 'frontend',
-    skills: ['Angular', 'TypeScript', 'RxJS', 'Tailwind CSS', 'HTML5 / CSS3', 'REST integration'],
+    skills: [
+      'Redux Toolkit',
+      'RTK Query',
+      'TanStack Query',
+      'Zustand',
+      'React Hook Form',
+      'Zod',
+    ],
   },
   {
-    title: 'Cloud & DevOps',
-    subtitle: 'AWS certified path',
+    title: 'UI & Styling',
+    subtitle: 'Design systems',
     iconBg: 'rgba(107,122,153,0.15)',
     iconBorder: '1px solid rgba(107,122,153,0.2)',
     iconColor: '#A8B2CB',
     icon: 'cloud',
-    skills: ['AWS EC2', 'AWS S3', 'AWS SQS', 'AWS RDS', 'Git / GitHub', 'CI/CD', 'Linux'],
+    skills: [
+      'Tailwind CSS',
+      'Material UI',
+      'Radix UI',
+      'shadcn/ui',
+      'HeroUI',
+      'Framer Motion',
+    ],
   },
   {
-    title: 'Architecture',
-    subtitle: 'Design patterns',
+    title: 'Integrations & Craft',
+    subtitle: 'APIs & quality',
     iconBg: 'rgba(0,168,130,0.1)',
     iconBorder: '1px solid rgba(0,168,130,0.2)',
     iconColor: '#00D4AA',
     icon: 'architecture',
     skills: [
-      'SaaS systems',
-      'Multi-tenancy',
-      'Repository pattern',
-      'Event-driven',
-      'API versioning',
-      'Webhooks',
+      'REST APIs',
+      'AI / LLM APIs',
+      'Stripe',
+      'Firebase',
+      'Recharts',
+      'Axios',
+      'Responsive Design',
+      'WCAG Accessibility',
+      'Performance',
+      'SSR / SSG',
+      'Figma-to-Code',
     ],
   },
 ];
@@ -99,9 +117,10 @@ export default function TechnicalToolkit() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="fade-up text-center mb-14">
           <p className="font-mono text-teal text-sm mb-3 tracking-widest">//&nbsp;02. skills</p>
-          <h2 className="text-4xl font-bold text-text">Technical toolkit</h2>
+          <h2 className="text-4xl font-bold text-text">The stack I reach for</h2>
           <p className="text-sub mt-3 max-w-xl mx-auto text-[15px]">
-            Every technology I reach for has a reason. I build with depth, not breadth.
+            Production-tested tools for building scalable SaaS dashboards, design systems, and
+            AI-integrated interfaces.
           </p>
         </div>
 

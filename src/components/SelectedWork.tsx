@@ -5,7 +5,14 @@ interface SelectedWorkProps {
   onOpenProjects: () => void;
 }
 
-const FEATURED_STACK = ['Laravel 11', 'Angular 17', 'AWS SQS', 'Redis', 'MySQL', 'Sanctum'];
+const FEATURED_STACK = [
+  'Next.js 15',
+  'React 19',
+  'TypeScript',
+  'TanStack Query',
+  'Firebase',
+  'Stripe',
+];
 
 export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
   const [imgError, setImgError] = useState(false);
@@ -41,15 +48,13 @@ export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
                     <span className="tag tag-gray">SaaS</span>
                   </div>
 
-                  <h3 className="text-2xl font-bold text-text mb-3">
-                    Multi-tenant SaaS Platform
-                  </h3>
+                  <h3 className="text-2xl font-bold text-text mb-3">Watchlytics</h3>
 
                   <p className="text-sub text-[15px] leading-relaxed mb-6">
-                    A full-featured subscription SaaS system with tenant isolation, automated
-                    billing, background invoice generation via AWS SQS, and a role-based permission
-                    system. Built from scratch using the service pattern for clean separation of
-                    concerns.
+                    A production-grade SaaS dashboard unifying inventory management, market
+                    intelligence, AI-powered deal evaluation, sales &amp; shipping, and financial
+                    reporting across 6+ marketplaces — eBay, Shopify, WooCommerce, Chrono24, Bezel,
+                    and Facebook.
                   </p>
 
                   <div className="flex flex-wrap gap-2 mb-6">
@@ -62,16 +67,16 @@ export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
 
                   <div className="grid grid-cols-3 gap-4 p-4 bg-surface rounded-xl border border-border mb-6">
                     <div className="text-center">
-                      <div className="text-lg font-bold text-teal tabular-nums">99.2%</div>
-                      <div className="text-xs text-muted font-mono mt-1">Uptime</div>
+                      <div className="text-lg font-bold text-teal tabular-nums">240+</div>
+                      <div className="text-xs text-muted font-mono mt-1">Components</div>
                     </div>
                     <div className="text-center border-x border-border">
-                      <div className="text-lg font-bold text-text tabular-nums">50ms</div>
-                      <div className="text-xs text-muted font-mono mt-1">API response</div>
+                      <div className="text-lg font-bold text-text tabular-nums">6+</div>
+                      <div className="text-xs text-muted font-mono mt-1">Marketplaces</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-lg font-bold text-text tabular-nums">20+</div>
-                      <div className="text-xs text-muted font-mono mt-1">Tenants</div>
+                      <div className="text-lg font-bold text-text tabular-nums">8</div>
+                      <div className="text-xs text-muted font-mono mt-1">Shipped projects</div>
                     </div>
                   </div>
                 </div>
@@ -96,12 +101,12 @@ export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
                     View All Projects
                   </button>
                   <a
-                    href={BASIC_INFO.githubLink}
+                    href="https://watchlytics.io/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-ghost text-sm py-2.5 px-5 whitespace-nowrap"
                   >
-                    GitHub
+                    Live site
                   </a>
                 </div>
               </div>
@@ -115,16 +120,15 @@ export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
                 >
                   {imgError ? (
                     <div className="flex flex-col items-center gap-2 py-12 px-4 text-center">
-                      <span className="text-teal text-sm font-mono">Multi-tenant SaaS Architecture</span>
-                      <span className="text-xs text-muted">Click to explore all 4 projects &amp; demos</span>
+                      <span className="text-teal text-sm font-mono">Watchlytics SaaS Dashboard</span>
+                      <span className="text-xs text-muted">Click to explore all 8 projects</span>
                     </div>
                   ) : (
                     <img
                       src={FEATURED_OVERVIEW_IMAGE}
-                      alt="Multi-tenant SaaS Platform architecture overview diagram"
-                      referrerPolicy="no-referrer"
+                      alt="Watchlytics multi-channel e-commerce SaaS dashboard"
                       onError={() => setImgError(true)}
-                      className="w-full h-full object-contain rounded-lg"
+                      className="w-full h-full object-cover object-top rounded-lg max-h-[360px]"
                     />
                   )}
                 </button>

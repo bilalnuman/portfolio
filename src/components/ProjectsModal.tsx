@@ -110,11 +110,10 @@ export default function ProjectsModal({ isOpen, onClose }: ProjectsModalProps) {
                     <img
                       src={project.thumbnail}
                       alt={project.title}
-                      referrerPolicy="no-referrer"
                       onError={() =>
                         setFailedThumbnails((prev) => ({ ...prev, [project.id]: true }))
                       }
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   )}
                 </div>
@@ -166,17 +165,30 @@ export default function ProjectsModal({ isOpen, onClose }: ProjectsModalProps) {
               <div className="w-2.5 h-2.5 rounded-full bg-[#28C840] shrink-0" />
               <span className="ml-3 text-xs font-mono text-muted truncate">
                 {activeProject.title}
+                {activeProject.company ? ` · ${activeProject.company}` : ''}
               </span>
             </div>
 
-            <button
-              type="button"
-              onClick={onClose}
-              aria-label="Close projects showcase"
-              className="w-9 h-9 rounded-lg border border-teal/20 bg-surface text-muted hover:text-teal hover:border-teal/50 flex items-center justify-center transition-all duration-200 cursor-pointer shrink-0"
-            >
-              ✕
-            </button>
+            <div className="flex items-center gap-2 shrink-0">
+              {activeProject.liveUrl && (
+                <a
+                  href={activeProject.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3 py-1.5 rounded-lg border border-teal/25 bg-surface text-xs font-mono text-teal hover:border-teal/60 transition-all duration-200 whitespace-nowrap"
+                >
+                  Visit live site ↗
+                </a>
+              )}
+              <button
+                type="button"
+                onClick={onClose}
+                aria-label="Close projects showcase"
+                className="w-9 h-9 rounded-lg border border-teal/20 bg-surface text-muted hover:text-teal hover:border-teal/50 flex items-center justify-center transition-all duration-200 cursor-pointer shrink-0"
+              >
+                ✕
+              </button>
+            </div>
           </div>
 
           {/* Active slide body */}
@@ -187,7 +199,8 @@ export default function ProjectsModal({ isOpen, onClose }: ProjectsModalProps) {
             >
               <div className="mb-6">
                 <h3 className="text-xl md:text-2xl font-bold text-text">{activeSlide.title}</h3>
-                <div className="flex gap-1.5 mt-2 flex-wrap">
+                <p className="text-sm text-muted mt-1">{activeProject.blurb}</p>
+                <div className="flex gap-1.5 mt-3 flex-wrap">
                   {activeProject.stack.map((tech) => (
                     <span
                       key={tech}
@@ -252,47 +265,13 @@ export default function ProjectsModal({ isOpen, onClose }: ProjectsModalProps) {
                     <img
                       src={activeSlide.imageUrl}
                       alt={`${activeProject.title} - ${activeSlide.title}`}
-                      referrerPolicy="no-referrer"
                       onError={() =>
                         setFailedMedia((prev) => ({
                           ...prev,
                           [activeSlide.imageUrl]: true,
                         }))
                       }
-                      className="w-full max-h-[65vh] object-contain rounded-lg"
-                    />
-                  )}
-                </div>
-              )}
-
-              {activeSlide.type === 'video' && (
-                <div className="rounded-xl border border-border bg-bg p-3 flex items-center justify-center min-h-[300px]">
-                  {failedMedia[activeSlide.videoUrl] ? (
-                    <div className="py-16 px-4 text-center text-sm font-mono text-muted">
-                      Video stream could not be loaded.{' '}
-                      <a
-                        href={activeSlide.videoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-teal underline ml-1"
-                      >
-                        Open video directly
-                      </a>
-                    </div>
-                  ) : (
-                    <video
-                      key={activeSlide.videoUrl}
-                      src={activeSlide.videoUrl}
-                      controls
-                      playsInline
-                      preload="metadata"
-                      onError={() =>
-                        setFailedMedia((prev) => ({
-                          ...prev,
-                          [activeSlide.videoUrl]: true,
-                        }))
-                      }
-                      className="w-full max-h-[65vh] object-contain rounded-lg"
+                      className="w-full object-contain rounded-lg"
                     />
                   )}
                 </div>

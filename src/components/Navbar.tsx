@@ -30,8 +30,8 @@ export default function Navbar({ activeSection, onOpenProjects }: NavbarProps) {
         <a href="#home" className="flex items-center shrink-0">
           <img
             src={BASIC_INFO.logoSrc}
-            alt="Muhammad Adnan logo"
-            className="h-14 w-auto object-contain"
+            alt="Muhammad Bilal logo"
+            className="h-11 w-auto object-contain"
           />
         </a>
 

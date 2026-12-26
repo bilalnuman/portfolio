@@ -7,15 +7,15 @@ export default function Footer() {
         <a href="#home" className="shrink-0">
           <img
             src={BASIC_INFO.logoSrc}
-            alt="Muhammad Adnan logo"
-            className="h-16 w-auto object-contain"
+            alt="Muhammad Bilal logo"
+            className="h-12 w-auto object-contain"
           />
         </a>
         <span className="text-xs text-muted font-mono text-center">
-          {BASIC_INFO.fullName} · Laravel &amp; Full-Stack Developer · Lahore, Pakistan
+          © 2026 {BASIC_INFO.fullName} · Senior Full-Stack Engineer · Lahore, Pakistan
         </span>
         <span className="text-xs text-muted font-mono text-center">
-          Open to remote · On Site · Across Timezones
+          Open to remote · Lahore · Select freelance work
         </span>
       </div>
     </footer>

@@ -11,11 +11,11 @@ export default function Contact() {
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <div className="fade-up max-w-2xl mx-auto text-center">
           <p className="font-mono text-teal text-sm mb-3 tracking-widest">//&nbsp;06. contact</p>
-          <h2 className="text-4xl font-bold text-text mb-4">Let&apos;s work together</h2>
+          <h2 className="text-4xl font-bold text-text mb-4">Let&apos;s build something</h2>
           <p className="text-sub text-[15px] leading-relaxed mb-10">
-            I&apos;m currently available for remote contract and full-time roles. If you&apos;re
-            building something with Laravel or need a reliable full-stack developer in your EU/AU
-            timezone window — let&apos;s talk.
+            Open to full-stack &amp; frontend roles — remote or in Lahore — and select freelance
+            work. If you&apos;re building a React, Next.js, Node.js, or AI-integrated SaaS product,
+            let&apos;s talk.
           </p>
 
           <div className="bg-card border border-border rounded-2xl p-8 text-left mb-8">

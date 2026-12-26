@@ -50,8 +50,8 @@ export default function WorkHistory() {
 
                   <div className="flex flex-wrap gap-2">
                     {item.tags.map((tag) => (
-                      <span key={tag} className="skill-badge first-letter-uppercase">
-                        {tag.toLowerCase()}
+                      <span key={tag} className="skill-badge">
+                        {tag}
                       </span>
                     ))}
                   </div>

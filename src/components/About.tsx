@@ -7,26 +7,24 @@ export default function About() {
         <div className="fade-up grid lg:grid-cols-5 gap-16 items-start">
           <div className="lg:col-span-3">
             <p className="font-mono text-teal text-sm mb-3 tracking-widest">//&nbsp;01. about</p>
-            <h2 className="text-4xl font-bold mb-6 text-text">The developer behind the code</h2>
+            <h2 className="text-4xl font-bold mb-6 text-text">Senior Full-Stack who ships</h2>
 
             <div className="space-y-4 text-sub text-[15px] leading-relaxed">
               <p>
-                I&apos;m a full-stack developer from Lahore, Pakistan with over 5 years of hands-on
-                experience building and scaling web applications. My foundation is Laravel —
-                specifically designing service-oriented, maintainable backend systems that teams
-                can confidently work in and ship from.
+                I build end-to-end products from accessible, high-craft interfaces down to
+                resilient backends — covering auth, relational data modeling, async workers, and
+                cloud deployment, with a focus on voice agents, LLM tools, and document-AI systems.
               </p>
               <p>
-                I&apos;ve built SaaS platforms from zero — handling multi-tenancy, background job
-                processing, REST API design, and AWS infrastructure. On the frontend, I work in
-                Angular to deliver clean, responsive interfaces that connect seamlessly with robust
-                APIs.
+                Over 5+ years working with international teams and agencies like Digimark,
+                Zweidevs, and Disruptive Effects, I&apos;ve delivered multi-tenant SaaS platforms,
+                AI-powered dashboards, and multi-channel marketplace integrations in Node.js,
+                React, Next.js, and TypeScript.
               </p>
               <p>
-                I&apos;ve worked remotely and I understand what it takes to collaborate
-                async-first: clear written communication, self-directed delivery, and reliable
-                execution across timezones. I&apos;m actively looking for remote roles with teams
-                in any timezone.
+                I&apos;m remote-first and thrive across distributed teams — owning component
+                systems, frontend performance, accessibility (WCAG), and reliable delivery from
+                Figma to production.
               </p>
             </div>
 
@@ -100,7 +98,7 @@ export default function About() {
                   </div>
                   <div>
                     <div className="text-sm font-medium text-text">Lahore, Pakistan</div>
-                    <div className="text-xs text-muted font-mono">UTC+5 · PKT</div>
+                    <div className="text-xs text-muted font-mono">UTC+5 · Remote</div>
                   </div>
                 </div>
 
@@ -120,8 +118,8 @@ export default function About() {
                     </svg>
                   </div>
                   <div>
-                    <div className="text-sm font-medium text-text">Remote-ready</div>
-                    <div className="text-xs text-muted font-mono">Async-first workflow</div>
+                    <div className="text-sm font-medium text-text">Remote-first</div>
+                    <div className="text-xs text-muted font-mono">Component systems &amp; SaaS</div>
                   </div>
                 </div>
 
@@ -140,10 +138,8 @@ export default function About() {
                     </svg>
                   </div>
                   <div>
-                    <div className="text-sm font-medium text-text">Timezone overlap</div>
-                    <div className="text-xs text-muted font-mono">
-                      Comfortable with any timezone
-                    </div>
+                    <div className="text-sm font-medium text-text">B.S. Software Engineering</div>
+                    <div className="text-xs text-muted font-mono">GCUF · 2016 – 2020</div>
                   </div>
                 </div>
               </div>
@@ -151,27 +147,27 @@ export default function About() {
 
             <div className="bg-card border border-border rounded-xl p-6">
               <h3 className="text-xs font-mono text-muted uppercase tracking-widest mb-4">
-                Languages
+                Focus areas
               </h3>
 
               <div className="space-y-3">
                 <div>
                   <div className="flex justify-between text-sm mb-1">
-                    <span className="text-sub">English</span>
-                    <span className="text-teal font-mono text-xs">Professional</span>
+                    <span className="text-sub">React · Next.js · TypeScript</span>
+                    <span className="text-teal font-mono text-xs">Core</span>
                   </div>
                   <div className="h-1.5 bg-surface rounded-full overflow-hidden">
-                    <div className="h-full bg-teal rounded-full w-[78%]" />
+                    <div className="h-full bg-teal rounded-full w-[95%]" />
                   </div>
                 </div>
 
                 <div>
                   <div className="flex justify-between text-sm mb-1">
-                    <span className="text-sub">Urdu</span>
-                    <span className="text-amber font-mono text-xs">Native</span>
+                    <span className="text-sub">Node.js · AI &amp; LLM Integrations</span>
+                    <span className="text-amber font-mono text-xs">Full-Stack</span>
                   </div>
                   <div className="h-1.5 bg-surface rounded-full overflow-hidden">
-                    <div className="h-full bg-amber rounded-full w-full" />
+                    <div className="h-full bg-amber rounded-full w-[88%]" />
                   </div>
                 </div>
               </div>

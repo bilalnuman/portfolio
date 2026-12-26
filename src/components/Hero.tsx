@@ -17,25 +17,24 @@ export default function Hero({ onOpenProjects }: HeroProps) {
             <div className="flex items-center gap-3 mb-6">
               <div className="status-dot" />
               <span className="text-xs font-mono text-teal tracking-widest uppercase">
-                Available for remote work
+                Available for Full-Stack roles · Remote &amp; Lahore
               </span>
             </div>
 
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight mb-4 text-text">
               Muhammad
               <br />
-              <span className="text-teal teal-glow">Adnan</span>
+              <span className="text-teal teal-glow">Bilal</span>
               <span className="cursor-blink" aria-hidden="true" />
             </h1>
 
             <p className="text-xl font-light text-sub mb-2 leading-relaxed">
-              Laravel &amp; Full-Stack Developer
+              Senior Full-Stack JavaScript Engineer
             </p>
 
             <p className="text-sub text-base leading-relaxed mb-8 max-w-lg">
-              5+ years building production SaaS systems with service-oriented architecture,
-              background queues, and REST APIs. Based in Pakistan — working with teams in Europe
-              &amp; USA.
+              5+ years crafting scalable, accessible, high-performance interfaces in Node.js,
+              React, Next.js &amp; TypeScript — including AI-integrated product UIs.
             </p>
 
             <div className="flex flex-wrap gap-3 mb-10">
@@ -69,13 +68,13 @@ export default function Hero({ onOpenProjects }: HeroProps) {
               </div>
               <div className="w-px bg-border" />
               <div>
-                <div className="text-2xl font-bold text-text tabular-nums">20+</div>
-                <div className="text-xs text-muted font-mono mt-1">projects shipped</div>
+                <div className="text-2xl font-bold text-text tabular-nums">10+</div>
+                <div className="text-xs text-muted font-mono mt-1">products shipped</div>
               </div>
               <div className="w-px bg-border" />
               <div>
-                <div className="text-2xl font-bold text-text tabular-nums">3</div>
-                <div className="text-xs text-muted font-mono mt-1">SaaS systems built</div>
+                <div className="text-2xl font-bold text-text tabular-nums">6+</div>
+                <div className="text-xs text-muted font-mono mt-1">marketplace integrations</div>
               </div>
               <div className="w-px bg-border" />
               <div>
@@ -91,58 +90,58 @@ export default function Hero({ onOpenProjects }: HeroProps) {
                 <div className="w-3 h-3 rounded-full bg-red-500 opacity-70" />
                 <div className="w-3 h-3 rounded-full bg-yellow-500 opacity-70" />
                 <div className="w-3 h-3 rounded-full bg-green-500 opacity-70" />
-                <span className="ml-2 text-xs font-mono text-muted">UserService.php</span>
+                <span className="ml-2 text-xs font-mono text-muted">ProjectService.ts</span>
               </div>
 
               <pre className="p-6 text-sm font-mono leading-relaxed overflow-x-auto">
                 <code>
-                  <span className="text-teal">namespace</span>{' '}
-                  <span className="text-sub">App\Services;</span>
+                  <span className="text-teal">import</span> {'{ '}
+                  <span className="text-amber">QueryClient</span>
+                  {' } '}
+                  <span className="text-teal">from</span>{' '}
+                  <span className="text-sub">&apos;@tanstack/react-query&apos;</span>;
                   {'\n\n'}
-                  <span className="text-teal">class</span>{' '}
-                  <span className="text-amber">UserService</span> {'{'}
+                  <span className="text-teal">export class</span>{' '}
+                  <span className="text-amber">SaaSPlatform</span> {'{'}
                   {'\n  '}
-                  <span className="text-teal">public function</span>{' '}
-                  <span className="text-text">__construct</span>(
+                  <span className="text-teal">constructor</span>(
                   {'\n    '}
-                  <span className="text-teal">private</span>{' '}
-                  <span className="text-amber">UserRepository</span>{' '}
-                  <span className="text-sub">$repo</span>,
+                  <span className="text-teal">private readonly</span>{' '}
+                  <span className="text-sub">api</span>:{' '}
+                  <span className="text-amber">ApiClient</span>,
                   {'\n    '}
-                  <span className="text-teal">private</span>{' '}
-                  <span className="text-amber">MailService</span>{'   '}
-                  <span className="text-sub">$mail</span>,
+                  <span className="text-teal">private readonly</span>{' '}
+                  <span className="text-sub">ai</span>:{' '}
+                  <span className="text-amber">VoiceAgentSDK</span>,
                   {'\n    '}
-                  <span className="text-teal">private</span>{' '}
-                  <span className="text-amber">CacheService</span>{'  '}
-                  <span className="text-sub">$cache</span>,
+                  <span className="text-teal">private readonly</span>{' '}
+                  <span className="text-sub">cache</span>:{' '}
+                  <span className="text-amber">QueryClient</span>,
                   {'\n  '}
                   ) {'{}'}
                   {'\n\n  '}
-                  <span className="text-teal">public function</span>{' '}
-                  <span className="text-text">register</span>(
-                  <span className="text-amber">RegisterDTO</span>{' '}
-                  <span className="text-sub">$dto</span>):{' '}
-                  <span className="text-amber">User</span> {'{'}
+                  <span className="text-teal">async</span>{' '}
+                  <span className="text-text">shipFeature</span>(
+                  <span className="text-sub">spec</span>:{' '}
+                  <span className="text-amber">ProductSpec</span>):{' '}
+                  <span className="text-amber">Promise</span>&lt;
+                  <span className="text-amber">Release</span>&gt; {'{'}
                   {'\n    '}
-                  <span className="text-sub">$user</span> ={' '}
-                  <span className="text-sub">$this</span>-&gt;
-                  <span className="text-sub">repo</span>-&gt;
-                  <span className="text-text">create</span>(
-                  <span className="text-sub">$dto</span>);
+                  <span className="text-teal">const</span>{' '}
+                  <span className="text-sub">data</span> ={' '}
+                  <span className="text-teal">await</span>{' '}
+                  <span className="text-sub">this</span>.<span className="text-sub">api</span>.
+                  <span className="text-text">sync</span>(<span className="text-sub">spec</span>);
                   {'\n    '}
-                  <span className="text-sub">$this</span>-&gt;
-                  <span className="text-sub">mail</span>-&gt;
-                  <span className="text-text">sendWelcome</span>(
-                  <span className="text-sub">$user</span>);
+                  <span className="text-teal">await</span>{' '}
+                  <span className="text-sub">this</span>.<span className="text-sub">ai</span>.
+                  <span className="text-text">evaluate</span>(<span className="text-sub">data</span>);
                   {'\n    '}
-                  <span className="text-sub">$this</span>-&gt;
-                  <span className="text-sub">cache</span>-&gt;
-                  <span className="text-text">warm</span>(
-                  <span className="text-sub">$user</span>);
+                  <span className="text-sub">this</span>.<span className="text-sub">cache</span>.
+                  <span className="text-text">invalidateQueries</span>();
                   {'\n    '}
                   <span className="text-teal">return</span>{' '}
-                  <span className="text-sub">$user</span>;
+                  <span className="text-sub">data</span>;
                   {'\n  }'}
                   {'\n}'}
                 </code>
@@ -151,10 +150,10 @@ export default function Hero({ onOpenProjects }: HeroProps) {
 
             <div className="flex gap-3 mt-4 justify-end">
               <div className="skill-badge">
-                <span className="text-teal">✓</span> Service pattern
+                <span className="text-teal">✓</span> Type-safe architecture
               </div>
               <div className="skill-badge">
-                <span className="text-teal">✓</span> Clean architecture
+                <span className="text-teal">✓</span> AI-integrated UIs
               </div>
             </div>
           </div>
