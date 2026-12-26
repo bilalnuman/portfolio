@@ -70,10 +70,10 @@ export default function RemoteWork() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="fade-up text-center mb-14">
           <p className="font-mono text-teal text-sm mb-3 tracking-widest">//&nbsp;05. what i do</p>
-          <h2 className="text-4xl font-bold text-text">Frontend, done properly</h2>
+          <h2 className="text-4xl font-bold text-text">Full-stack, done properly</h2>
           <p className="text-sub mt-3 max-w-xl mx-auto text-[15px]">
-            End-to-end engineering services and remote collaboration built for modern product
-            teams.
+            End-to-end engineering from resilient APIs and backends to fast, accessible interfaces
+            for modern product teams.
           </p>
         </div>
 

@@ -18,6 +18,8 @@ const TOOLKIT_GROUPS: ToolkitGroup[] = [
     icon: 'backend',
     skills: [
       'Node.js',
+      'Express.js',
+      'NestJS',
       'React.js',
       'Next.js',
       'TypeScript',
