@@ -13,7 +13,7 @@ A modern, responsive single-page portfolio built with React, TypeScript, Vite, a
 ### Key Features
 
 - **Responsive Navigation & Scroll Spy** — Fixed glassmorphic navigation bar with active section tracking, mobile drawer menu, and direct CV download.
-- **Interactive Project Showcase Modal** — Browse all 8 shipped projects with sidebar thumbnails, multi-slide overviews, full-resolution preview captures, live site links, and keyboard navigation (`Escape`, `←`, `→`).
+- **Interactive Project Showcase Modal** — Browse all 7 shipped projects with sidebar thumbnails, multi-slide overviews, full-resolution preview captures, live site links, and keyboard navigation (`Escape`, `←`, `→`).
 - **Career & Education Timeline** — Structured timeline covering roles at Digimark, Zweidevs, and Disruptive Effects alongside B.S. Software Engineering at GCUF.
 - **Technical Toolkit** — Organized breakdown across Core, State & Data, UI & Styling, and Integrations & Craft.
 - **Services & Remote Collaboration** — Overview of engineering capabilities including Full-Stack Engineering, AI-Integrated UIs, Performance & Accessibility, and component systems.
@@ -26,14 +26,13 @@ A modern, responsive single-page portfolio built with React, TypeScript, Vite, a
 
 | Project | Summary | Core Stack | Live Link |
 | :--- | :--- | :--- | :--- |
-| **Watchlytics** | Multi-channel e-commerce & inventory SaaS across 6+ marketplaces with 240+ UI components and AI deal evaluation. | Next.js 15, React 19, TypeScript, TanStack Query, Firebase, Stripe | [watchlytics.io](https://watchlytics.io/) |
+| **Watchlytics** | Multi-channel e-commerce & inventory SaaS across 6+ marketplaces with 240+ UI components and AI deal evaluation. | Node.js, Next.js 15, React 19, TypeScript, TanStack Query, Firebase, Stripe | [watchlytics.io](https://watchlytics.io/) |
 | **PlanEx** | Enterprise workforce & operations management SaaS covering HR, attendance, payroll, and project tracking. | Node.js, Next.js 16, React 19, TypeScript, Zustand, Radix UI | [planex-app.digimarkdevelopers.live](https://planex-app.digimarkdevelopers.live) |
 | **Scintia Callflow** | Sales-facing portal of a multi-panel AI voice-agent SaaS with call analytics and billing workflows. | React.js, TypeScript, Redux Toolkit, RTK Query, Tailwind CSS | [sales.scintiacallflow.ai](https://sales.scintiacallflow.ai/) |
-| **Digimark** | Generative AI development company website featuring an integrated RAG-based chat system. | Node.js, Next.js, React, TypeScript, RAG | [digimarkdevelopers.com](https://digimarkdevelopers.com/) |
 | **Docsify** | AI-powered multi-format document translation app supporting PDF, DOCX, and TXT files. | Node.js, Next.js, React, TypeScript, AI Translation APIs | [docsify.io](https://docsify.io/) |
-| **Mall Shark** | E-commerce marketplace connecting buyers and sellers with responsive reusable UI components. | Node.js, Next.js, React, TypeScript, Tailwind CSS | [mallshark.com](https://mallshark.com) |
-| **Mycloudclo** | On-demand closet storage platform featuring subscriptions, metered usage, dunning, and VAT invoicing. | Next.js, React, TypeScript, Tailwind CSS | [mycloudclo.com](https://mycloudclo.com) |
-| **Gnizzel** | Marketplace helping clinics connect with new patients via deals and last-minute booking slots. | Next.js, React, TypeScript, Tailwind CSS | [gnizzel.com](https://www.gnizzel.com/) |
+| **Mall Shark** | Multi-vendor U.S. e-commerce marketplace connecting small businesses and shoppers with AI search, unified cart, and crypto checkout. | Node.js, Next.js, React, TypeScript, Tailwind CSS | [mallshark.com](https://mallshark.com) |
+| **Mycloudclo** | On-demand wardrobe storage platform with digital closet cataloging, 48-hour delivery, subscriptions, metered usage, dunning, and VAT invoicing. | Next.js, React, TypeScript, Tailwind CSS | [mycloudclo.com](https://mycloudclo.com) |
+| **Gnizzel** | Dental marketplace connecting clinics with patients via promotional deals, calendar management, and last-minute appointment booking. | Node.js, Next.js, React, TypeScript, Tailwind CSS | [gnizzel.com](https://www.gnizzel.com/) |
 
 ---
 

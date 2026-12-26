@@ -138,6 +138,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     company: 'Zweidevs',
     blurb: 'Multi-channel e-commerce & inventory management SaaS.',
     stack: [
+      'Node.js',
       'Next.js 15',
       'React 19',
       'TypeScript',
@@ -287,48 +288,6 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     ],
   },
   {
-    id: 4,
-    title: 'Digimark',
-    company: 'Digimark',
-    blurb: 'Generative AI development company website with RAG-based chat system.',
-    stack: ['Node.js', 'Next.js', 'React', 'TypeScript', 'RAG-based Chat System'],
-    category: 'Featured · AI Web',
-    accentColor: '#F59E0B',
-    thumbnail: '/assets/bilal/digimark.png',
-    liveUrl: 'https://digimarkdevelopers.com/',
-    slides: [
-      {
-        type: 'sections',
-        label: 'Overview',
-        title: 'Digimark',
-        sections: [
-          {
-            heading: 'Project Overview',
-            paragraphs: [
-              'Built the complete website for Digimark, a cutting-edge generative AI development company. The site showcases AI solutions and services with an integrated RAG (Retrieval-Augmented Generation) based chat system, enabling clients to interact with AI-powered features seamlessly.',
-              "Delivered a modern, responsive interface that highlights the company's expertise in generative AI and machine learning across various industries.",
-            ],
-          },
-          {
-            heading: 'Key Highlights',
-            bullets: [
-              'Integrated RAG-based conversational chat system',
-              'Showcases generative AI and machine learning services',
-              'Built with Node.js, Next.js, React, and TypeScript',
-              'Responsive, high-performance marketing experience',
-            ],
-          },
-        ],
-      },
-      {
-        type: 'screenshot',
-        label: 'Preview',
-        title: 'Website Capture',
-        imageUrl: '/assets/bilal/digimark.png',
-      },
-    ],
-  },
-  {
     id: 5,
     title: 'Docsify',
     company: 'Zweidevs',
@@ -381,7 +340,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     id: 6,
     title: 'Mall Shark',
     company: 'Disruptive Effects',
-    blurb: 'E-commerce marketplace connecting buyers and sellers.',
+    blurb: 'Multi-vendor e-commerce marketplace connecting small businesses and shoppers.',
     stack: ['Node.js', 'Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     category: 'E-Commerce Marketplace',
     accentColor: '#06B6D4',
@@ -389,12 +348,27 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     liveUrl: 'https://mallshark.com',
     slides: [
       {
-        type: 'text',
+        type: 'sections',
         label: 'Overview',
         title: 'Mall Shark',
-        paragraphs: [
-          'An e-commerce marketplace platform designed to make online buying and selling effortless for both buyers and sellers.',
-          'Built responsive interfaces and reusable components for a smooth, hassle-free shopping experience.',
+        sections: [
+          {
+            heading: 'Project Overview',
+            paragraphs: [
+              'Mall Shark is a multi-vendor U.S. e-commerce marketplace connecting shoppers with hundreds of small businesses and independent merchants in one unified platform. It spans categories including fashion, electronics, home goods, and year-round curated deals.',
+              'The platform pairs AI-powered product search and discovery with a unified multi-vendor cart, supporting traditional online payments alongside crypto-friendly checkout options. Built responsive interfaces and reusable UI components focused on delivering a fast, seamless shopping and selling experience.',
+            ],
+          },
+          {
+            heading: 'Key Highlights',
+            bullets: [
+              'Multi-vendor marketplace ecosystem built for small businesses and independent sellers',
+              'AI-driven product search and discovery across diverse shopping categories',
+              'Unified multi-vendor cart and streamlined checkout supporting cards, PayPal, and crypto',
+              'Dedicated merchant storefronts with listings, analytics, and order-tracking workflows',
+              'Responsive, reusable React & Next.js component library tailored for cross-device shopping',
+            ],
+          },
         ],
       },
       {
@@ -408,7 +382,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
     id: 7,
     title: 'Mycloudclo',
-    blurb: 'On-demand closet storage, managed from your phone.',
+    blurb: 'On-demand wardrobe & closet storage platform with digital cataloging.',
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     category: 'Consumer SaaS',
     accentColor: '#8B5CF6',
@@ -416,12 +390,27 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     liveUrl: 'https://mycloudclo.com',
     slides: [
       {
-        type: 'text',
+        type: 'sections',
         label: 'Overview',
         title: 'Mycloudclo',
-        paragraphs: [
-          'The ultimate closet solution — convenient clothing storage for seasonal clothes and closet overflow, managed right from your phone.',
-          'Built the frontend for subscriptions, metered usage, dunning, and VAT invoicing flows.',
+        sections: [
+          {
+            heading: 'Project Overview',
+            paragraphs: [
+              'CloudClo (Mycloudclo) is an on-demand wardrobe and seasonal clothing storage platform serving Greater Boston, managed entirely from phone or web. Users scan and catalog their garments, schedule doorstep pickups, store clothing in a climate-controlled (72°F), 24/7 video-monitored, fully insured facility, and request items back in as little as 48 hours.',
+              'The platform supports flexible monthly, seasonal (3-month / 6-month), and annual plans. Built the frontend for subscriptions, metered usage tracking, dunning, and VAT invoicing flows.',
+            ],
+          },
+          {
+            heading: 'Key Highlights',
+            bullets: [
+              'Digital closet photo cataloging to track every stored garment across mobile and web',
+              'Doorstep pickup scheduling and on-demand delivery returns within 48 hours',
+              'Flexible subscription plans (monthly, 3-month, 6-month seasonal, and annual)',
+              'Frontend architecture for subscriptions, metered usage, dunning, and VAT invoicing',
+              'Secure garment care positioning covering climate-controlled (72°F), insured storage',
+            ],
+          },
         ],
       },
       {
@@ -435,20 +424,35 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
     id: 8,
     title: 'Gnizzel',
-    blurb: 'Marketplace for clinics to find new patients.',
-    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    blurb: 'Dental marketplace connecting clinics with patients for bookings and deals.',
+    stack: ['Node.js', 'Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
     category: 'Healthcare Marketplace',
     accentColor: '#F59E0B',
     thumbnail: '/assets/bilal/gnizzel.png',
     liveUrl: 'https://www.gnizzel.com/',
     slides: [
       {
-        type: 'text',
+        type: 'sections',
         label: 'Overview',
         title: 'Gnizzel',
-        paragraphs: [
-          'A marketplace connecting clinics with new patients. Clinics can offer deals and publish available times, including last-minute appointments.',
-          'Built responsive, accessible booking interfaces and reusable UI components.',
+        sections: [
+          {
+            heading: 'Project Overview',
+            paragraphs: [
+              'Gnizzel is a digital health-tech marketplace designed to streamline dental clinic scheduling and connect practices directly with new patients seeking oral care. Clinics can organize their calendars, publish open and last-minute or cancelled appointment slots, and offer promotional deals to fill unused chair time.',
+              'Patients can quickly discover nearby dental clinics, compare available slots and offers, and book appointments with minimal friction. Built responsive, accessible booking interfaces and reusable UI components to keep the scheduling experience fast and intuitive for both clinics and patients.',
+            ],
+          },
+          {
+            heading: 'Key Highlights',
+            bullets: [
+              'Two-sided dental marketplace connecting patients directly with local clinics',
+              'Calendar organization with support for routine and last-minute cancelled slots',
+              'Promotional deals and offers helping clinics attract new patients',
+              'Streamlined, accessible patient booking flows across mobile and desktop',
+              'Reusable React & Next.js UI components backed by Node.js APIs',
+            ],
+          },
         ],
       },
       {

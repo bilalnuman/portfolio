@@ -6,6 +6,7 @@ interface SelectedWorkProps {
 }
 
 const FEATURED_STACK = [
+  'Node.js',
   'Next.js 15',
   'React 19',
   'TypeScript',
@@ -75,7 +76,7 @@ export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
                       <div className="text-xs text-muted font-mono mt-1">Marketplaces</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-lg font-bold text-text tabular-nums">8</div>
+                      <div className="text-lg font-bold text-text tabular-nums">7</div>
                       <div className="text-xs text-muted font-mono mt-1">Shipped projects</div>
                     </div>
                   </div>
@@ -121,7 +122,7 @@ export default function SelectedWork({ onOpenProjects }: SelectedWorkProps) {
                   {imgError ? (
                     <div className="flex flex-col items-center gap-2 py-12 px-4 text-center">
                       <span className="text-teal text-sm font-mono">Watchlytics SaaS Dashboard</span>
-                      <span className="text-xs text-muted">Click to explore all 8 projects</span>
+                      <span className="text-xs text-muted">Click to explore all 7 projects</span>
                     </div>
                   ) : (
                     <img
