@@ -17,7 +17,7 @@ A modern, responsive single-page portfolio built with React, TypeScript, Vite, a
 - **Career & Education Timeline** — Structured timeline covering roles at Digimark, Zweidevs, and Disruptive Effects alongside B.S. Software Engineering at GCUF.
 - **Technical Toolkit** — Organized breakdown across Core, State & Data, UI & Styling, and Integrations & Craft.
 - **Services & Remote Collaboration** — Overview of engineering capabilities including Full-Stack Engineering, AI-Integrated UIs, Performance & Accessibility, and component systems.
-- **Direct Contact Hub** — One-click links for Email, LinkedIn, GitHub, and WhatsApp.
+- **Direct Contact Hub** — One-click links for Email, LinkedIn, GitHub, and WhatsApp
 - **Accessibility & Motion Preferences** — Semantic landmarks, visible controls, image fallback handling, and `prefers-reduced-motion` support.
 
 ---
