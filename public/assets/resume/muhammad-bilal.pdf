@@ -1,0 +1,235 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [11 0 R 18 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 8788 >>
+stream
+BT /F2 22.00 Tf 0.050 0.070 0.120 rg 1 0 0 1 203.36 750.00 Tm (MUHAMMAD BILAL) Tj ET
+BT /F2 9.60 Tf 0.040 0.360 0.350 rg 1 0 0 1 84.57 732.50 Tm (Senior Full-Stack JavaScript Engineer  |  React, Next.js, Node.js, Express.js, NestJS & TypeScript) Tj ET
+BT /F1 8.75 Tf 0.240 0.290 0.370 rg 1 0 0 1 126.96 718.50 Tm (Lahore, Pakistan \(UTC+5 | Open to Remote\)   |   +92 314 1401358   |   ) Tj ET
+BT /F1 8.75 Tf 0.040 0.380 0.380 rg 1 0 0 1 402.27 718.50 Tm (bilal.kalri@gmail.com) Tj ET
+BT /F1 8.60 Tf 0.040 0.380 0.380 rg 1 0 0 1 130.51 706.00 Tm (linkedin.com/in/muhammad-bilal-mern) Tj ET
+BT /F1 8.60 Tf 0.450 0.500 0.580 rg 1 0 0 1 275.78 706.00 Tm (   |   ) Tj ET
+BT /F1 8.60 Tf 0.040 0.380 0.380 rg 1 0 0 1 292.36 706.00 Tm (github.com/bilalnuman) Tj ET
+BT /F1 8.60 Tf 0.450 0.500 0.580 rg 1 0 0 1 378.40 706.00 Tm (   |   ) Tj ET
+BT /F1 8.60 Tf 0.040 0.380 0.380 rg 1 0 0 1 394.98 706.00 Tm (bilal-numan.vercel.app) Tj ET
+BT /F2 9.80 Tf 0.040 0.360 0.350 rg 1 0 0 1 42.00 686.50 Tm (PROFESSIONAL SUMMARY) Tj ET
+q 0.040 0.440 0.410 RG 0.95 w 42.00 682.30 m 570.00 682.30 l S Q
+BT /F1 9.00 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 669.00 Tm (Senior Full-Stack JavaScript Engineer with 5+ years of experience designing, building, and shipping production SaaS platforms,) Tj ET
+BT /F1 9.00 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 656.00 Tm (multi-channel e-commerce marketplaces, and AI-integrated web applications. Combines scalable frontend architecture in React.js,) Tj ET
+BT /F1 9.00 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 643.00 Tm (Next.js \(15/16 App Router\), and TypeScript with resilient backend development in Node.js, Express.js, and NestJS. Hands-on with) Tj ET
+BT /F1 9.00 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 630.00 Tm (AI voice agents, LLM/OpenAI APIs, RAG workflows, document-AI translation, Stripe billing, RBAC authentication, and cloud) Tj ET
+BT /F1 9.00 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 617.00 Tm (deployments \(AWS, Azure, Vercel\). Experienced collaborating asynchronously with international product teams and clients across) Tj ET
+BT /F1 9.00 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 604.00 Tm (UK, EU, and global timezones.) Tj ET
+BT /F2 9.80 Tf 0.040 0.360 0.350 rg 1 0 0 1 42.00 579.00 Tm (TECHNICAL SKILLS) Tj ET
+q 0.040 0.440 0.410 RG 0.95 w 42.00 574.80 m 570.00 574.80 l S Q
+BT /F2 8.85 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 561.50 Tm (Core Stack: ) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 93.64 561.50 Tm (Node.js, Express.js, NestJS, React.js, Next.js \(15/16\), TypeScript, JavaScript \(ES6+\), HTML5, CSS3/SCSS) Tj ET
+BT /F2 8.85 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 546.50 Tm (State & Data: ) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 99.53 546.50 Tm (Redux Toolkit, RTK Query, TanStack Query \(React Query\), Zustand, React Hook Form, Zod, Axios, Recharts) Tj ET
+BT /F2 8.85 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 531.50 Tm (UI & Styling: ) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 97.07 531.50 Tm (Tailwind CSS, Material UI, Radix UI, shadcn/ui, HeroUI, Framer Motion, Responsive Design, Figma-to-Code) Tj ET
+BT /F2 8.85 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 516.50 Tm (AI & Integrations: ) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 118.22 516.50 Tm (REST APIs, AI / LLM APIs \(OpenAI, RAG, AI Voice Agents, Document-AI\), Stripe, Firebase, WebSockets) Tj ET
+BT /F2 8.85 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 501.50 Tm (Databases & Cloud: ) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 128.06 501.50 Tm (PostgreSQL, MongoDB, MySQL, AWS, Azure, Vercel, CI/CD Automation, Git / GitHub) Tj ET
+BT /F2 8.85 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 486.50 Tm (Engineering Craft: ) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 121.66 486.50 Tm (Multi-Tenant SaaS, JWT/OTP/RBAC Auth, SSR/SSG, WCAG Accessibility, Core Web Vitals, Unit/Integration) Tj ET
+BT /F1 8.85 Tf 0.160 0.200 0.270 rg 1 0 0 1 50.00 474.10 Tm (Testing, Agile/SCRUM, Async Client Delivery) Tj ET
+BT /F2 9.80 Tf 0.040 0.360 0.350 rg 1 0 0 1 42.00 447.60 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+q 0.040 0.440 0.410 RG 0.95 w 42.00 443.40 m 570.00 443.40 l S Q
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 430.10 Tm (Senior Full-Stack Engineer) Tj ET
+BT /F2 8.85 Tf 0.240 0.290 0.370 rg 1 0 0 1 427.82 430.10 Tm (Jan 10, 2025 - Dec 24, 2026 \(2 yrs\)) Tj ET
+BT /F3 8.80 Tf 0.250 0.300 0.380 rg 1 0 0 1 42.00 417.90 Tm (Digimark  |  Lahore, Pakistan \(On-site\)) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 404.90 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 404.90 Tm (Architect and ship end-to-end production SaaS applications across Next.js, React, TypeScript, Node.js, Express.js, and NestJS,) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 392.30 Tm (owning UI architecture, backend APIs, and cloud deployments.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 377.30 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 377.30 Tm (Lead frontend and API delivery for flagship platforms including PlanEx and Scintia Callflow, implementing RBAC security,) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 364.70 Tm (subscription billing, and real-time analytics workflows.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 349.70 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 349.70 Tm (Partner with international clients and cross-functional teams to translate Figma specifications into accessible, type-safe design) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 337.10 Tm (systems and maintainable codebases.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 322.10 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 322.10 Tm (Conduct code reviews, mentor junior developers, and standardize reusable component patterns across active client deliverables.) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 297.60 Tm (Frontend Engineer) Tj ET
+BT /F2 8.85 Tf 0.240 0.290 0.370 rg 1 0 0 1 498.67 297.60 Tm (2023 - 2024 \(1 yr\)) Tj ET
+BT /F3 8.80 Tf 0.250 0.300 0.380 rg 1 0 0 1 42.00 285.40 Tm (Zweidevs  |  Lahore, Pakistan \(Hybrid / Remote\)) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 272.40 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 272.40 Tm (Owned UI architecture, state management, and REST/AI API integration for production SaaS products built with React.js, Next.js,) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 259.80 Tm (and TypeScript.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 244.80 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 244.80 Tm (Delivered core product interfaces for Watchlytics and Docsify, combining complex dashboard workflows with third-party AI,) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 232.20 Tm (Firebase real-time, and Stripe integrations.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 217.20 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 217.20 Tm (Engineered data-heavy views with Redux Toolkit, RTK Query, and TanStack Query, improving responsiveness through code) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 204.60 Tm (splitting, lazy loading, and caching strategies.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 189.60 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 189.60 Tm (Collaborated closely with backend engineers and product designers to scope milestones, debug integration bottlenecks, and ship) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 177.00 Tm (iterative releases.) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 152.50 Tm (Frontend Developer) Tj ET
+BT /F2 8.85 Tf 0.240 0.290 0.370 rg 1 0 0 1 493.75 152.50 Tm (2021 - 2023 \(2 yrs\)) Tj ET
+BT /F3 8.80 Tf 0.250 0.300 0.380 rg 1 0 0 1 42.00 140.30 Tm (Disruptive Effects  |  Lahore, Pakistan) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 127.30 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 127.30 Tm (Built and shipped responsive, reusable React.js, Next.js, and TypeScript component libraries tailored for desktop and mobile web) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 114.70 Tm (applications.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 99.70 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 99.70 Tm (Delivered the Mall Shark multi-vendor e-commerce marketplace, integrating REST APIs and Node.js backend services.) Tj ET
+BT /F2 8.90 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 84.70 Tm (-) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 84.70 Tm (Strengthened cross-browser compatibility, WCAG accessibility compliance, and frontend load performance within Agile/SCRUM) Tj ET
+BT /F1 8.90 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 72.10 Tm (delivery cycles.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [402.27 716.50 485.04 726.95] /Border [0 0 0] /A << /S /URI /URI (mailto:bilal.kalri@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [130.51 704.00 275.78 714.30] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/muhammad-bilal-mern/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [292.36 704.00 378.40 714.30] /Border [0 0 0] /A << /S /URI /URI (https://github.com/bilalnuman) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [394.98 704.00 481.49 714.30] /Border [0 0 0] /A << /S /URI /URI (https://bilal-numan.vercel.app/) >> >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R] >>
+endobj
+12 0 obj
+<< /Length 8570 >>
+stream
+BT /F2 9.80 Tf 0.040 0.360 0.350 rg 1 0 0 1 42.00 750.00 Tm (KEY PROJECTS) Tj ET
+q 0.040 0.440 0.410 RG 0.95 w 42.00 745.80 m 570.00 745.80 l S Q
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 732.50 Tm (Watchlytics  |  ) Tj ET
+BT /F1 8.80 Tf 0.220 0.270 0.350 rg 1 0 0 1 110.80 732.50 Tm (Multi-Channel E-Commerce & Inventory SaaS \(Zweidevs\)) Tj ET
+BT /F1 8.30 Tf 0.040 0.380 0.380 rg 1 0 0 1 521.11 732.50 Tm (watchlytics.io) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 719.10 Tm (Production-grade SaaS dashboard unifying inventory management, market intelligence, sales and shipping, and financial reporting) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 706.50 Tm (across 6+ marketplaces.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 692.10 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 692.10 Tm (Multi-channel sync across eBay, Shopify, WooCommerce, Chrono24, Bezel, and Facebook with price monitoring and AI-powered) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 679.80 Tm (deal evaluation.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 665.70 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 665.70 Tm (Delivered 240+ reusable, type-safe UI components with Firebase real-time notifications, Stripe checkout, and subscription billing) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 653.40 Tm (flows.) Tj ET
+BT /F2 8.40 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 638.30 Tm (Tech Stack: ) Tj ET
+BT /F1 8.40 Tf 0.160 0.200 0.270 rg 1 0 0 1 91.48 638.30 Tm (Node.js, Next.js 15, React 19, TypeScript, TanStack Query, Tailwind CSS, HeroUI, Firebase, Stripe) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 614.80 Tm (PlanEx  |  ) Tj ET
+BT /F1 8.80 Tf 0.220 0.270 0.350 rg 1 0 0 1 88.80 614.80 Tm (Enterprise Workforce & Operations Management SaaS \(Digimark\)) Tj ET
+BT /F1 8.30 Tf 0.040 0.380 0.380 rg 1 0 0 1 439.92 614.80 Tm (planex-app.digimarkdevelopers.live) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 601.40 Tm (Multi-module enterprise workforce and operations platform replacing fragmented HR, project delivery, and financial management) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 588.80 Tm (tools.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 574.40 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 574.40 Tm (Built workflows for employee onboarding/offboarding, activity logs, project tracking, HR/attendance, leave, payroll, expenses, and) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 562.10 Tm (billing.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 548.00 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 548.00 Tm (Delivered 30+ reusable, type-safe components with real-time operational dashboards and Excel-based reporting.) Tj ET
+BT /F2 8.40 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 532.90 Tm (Tech Stack: ) Tj ET
+BT /F1 8.40 Tf 0.160 0.200 0.270 rg 1 0 0 1 91.48 532.90 Tm (Node.js, Next.js 16, React 19, TypeScript, Zustand, React Query, Tailwind CSS, Radix UI, Axios) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 509.40 Tm (Scintia Callflow  |  ) Tj ET
+BT /F1 8.80 Tf 0.220 0.270 0.350 rg 1 0 0 1 128.95 509.40 Tm (AI Voice-Agent SaaS Platform \(Digimark\)) Tj ET
+BT /F1 8.30 Tf 0.040 0.380 0.380 rg 1 0 0 1 488.83 509.40 Tm (sales.scintiacallflow.ai) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 496.00 Tm (Sales-facing portal of a multi-panel AI voice-agent SaaS platform tailored to high-volume sales teams.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 481.60 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 481.60 Tm (Built dashboards, subscription plan and billing management, call-log workflows, and real-time call analytics views.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 467.50 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 467.50 Tm (Integrated REST and AI voice-agent APIs for authentication, billing, and live metrics using Redux Toolkit and RTK Query.) Tj ET
+BT /F2 8.40 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 452.40 Tm (Tech Stack: ) Tj ET
+BT /F1 8.40 Tf 0.160 0.200 0.270 rg 1 0 0 1 91.48 452.40 Tm (React.js, TypeScript, Redux Toolkit, RTK Query, React Router, Tailwind CSS) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 428.90 Tm (Docsify  |  ) Tj ET
+BT /F1 8.80 Tf 0.220 0.270 0.350 rg 1 0 0 1 91.54 428.90 Tm (AI Multi-Format Document Translation App \(Zweidevs\)) Tj ET
+BT /F1 8.30 Tf 0.040 0.380 0.380 rg 1 0 0 1 535.41 428.90 Tm (docsify.io) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 415.50 Tm (AI-powered web application that translates multi-format documents into multiple languages through a clean, guided workflow.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 401.10 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 401.10 Tm (Built responsive file-upload and dynamic result-rendering pipelines supporting PDF, DOCX, and TXT document formats.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 387.00 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 387.00 Tm (Integrated third-party AI translation APIs with format-aware processing and clear user progress states.) Tj ET
+BT /F2 8.40 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 371.90 Tm (Tech Stack: ) Tj ET
+BT /F1 8.40 Tf 0.160 0.200 0.270 rg 1 0 0 1 91.48 371.90 Tm (Node.js, Next.js, React, TypeScript, Tailwind CSS, AI Translation APIs) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 348.40 Tm (Mall Shark  |  ) Tj ET
+BT /F1 8.80 Tf 0.220 0.270 0.350 rg 1 0 0 1 105.30 348.40 Tm (Multi-Vendor U.S. E-Commerce Marketplace \(Disruptive Effects\)) Tj ET
+BT /F1 8.30 Tf 0.040 0.380 0.380 rg 1 0 0 1 516.51 348.40 Tm (mallshark.com) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 335.00 Tm (Multi-vendor U.S. e-commerce marketplace connecting shoppers with hundreds of small businesses and independent merchants) Tj ET
+BT /F1 8.95 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 322.40 Tm (across fashion, electronics, home goods, and curated deals.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 308.00 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 308.00 Tm (Built responsive merchant storefronts with AI-driven product search, listings, analytics, and order-tracking workflows.) Tj ET
+BT /F2 8.80 Tf 0.040 0.440 0.410 rg 1 0 0 1 44.00 293.90 Tm (-) Tj ET
+BT /F1 8.80 Tf 0.140 0.170 0.230 rg 1 0 0 1 53.00 293.90 Tm (Supported a unified multi-vendor cart with streamlined checkout across cards, PayPal, and crypto payments.) Tj ET
+BT /F2 8.40 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 278.80 Tm (Tech Stack: ) Tj ET
+BT /F1 8.40 Tf 0.160 0.200 0.270 rg 1 0 0 1 91.48 278.80 Tm (Node.js, Next.js, React, TypeScript, Tailwind CSS) Tj ET
+BT /F2 9.80 Tf 0.040 0.360 0.350 rg 1 0 0 1 42.00 252.80 Tm (EDUCATION & CERTIFICATIONS) Tj ET
+q 0.040 0.440 0.410 RG 0.95 w 42.00 248.60 m 570.00 248.60 l S Q
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 235.30 Tm (B.S. in Software Engineering) Tj ET
+BT /F2 8.85 Tf 0.240 0.290 0.370 rg 1 0 0 1 522.77 235.30 Tm (2016 - 2020) Tj ET
+BT /F3 8.85 Tf 0.250 0.300 0.380 rg 1 0 0 1 42.00 222.70 Tm (Government College University Faisalabad \(GCUF\)  |  Faisalabad, Pakistan) Tj ET
+BT /F1 8.85 Tf 0.140 0.170 0.230 rg 1 0 0 1 42.00 209.90 Tm (Focused on web systems engineering, software architecture, databases, and human-computer interaction.) Tj ET
+BT /F2 9.90 Tf 0.050 0.070 0.120 rg 1 0 0 1 42.00 189.40 Tm (Next.js Developer Course) Tj ET
+BT /F2 8.85 Tf 0.240 0.290 0.370 rg 1 0 0 1 550.32 189.40 Tm (2021) Tj ET
+BT /F3 8.85 Tf 0.250 0.300 0.380 rg 1 0 0 1 42.00 176.80 Tm (Udemy  |  Certification) Tj ET
+BT /F2 9.80 Tf 0.040 0.360 0.350 rg 1 0 0 1 42.00 149.30 Tm (ADDITIONAL INFORMATION) Tj ET
+q 0.040 0.440 0.410 RG 0.95 w 42.00 145.10 m 570.00 145.10 l S Q
+BT /F2 8.90 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 131.80 Tm (Languages: ) Tj ET
+BT /F1 8.90 Tf 0.160 0.200 0.270 rg 1 0 0 1 94.42 131.80 Tm (English \(Professional Working Proficiency\), Urdu \(Native\)) Tj ET
+BT /F2 8.90 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 116.60 Tm (Availability: ) Tj ET
+BT /F1 8.90 Tf 0.160 0.200 0.270 rg 1 0 0 1 94.43 116.60 Tm (Open to Remote Full-Time, Contract & Select Freelance Roles  |  Notice Period Negotiable) Tj ET
+BT /F2 8.90 Tf 0.070 0.090 0.150 rg 1 0 0 1 42.00 101.40 Tm (Timezone & Overlap: ) Tj ET
+BT /F1 8.90 Tf 0.160 0.200 0.270 rg 1 0 0 1 133.00 101.40 Tm (PKT \(UTC+5\) with 4-5+ hours core morning overlap for UK/EU and flexible scheduling for US/AU teams) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [521.11 730.50 570.00 740.50] /Border [0 0 0] /A << /S /URI /URI (https://watchlytics.io/) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [439.92 612.80 570.00 622.80] /Border [0 0 0] /A << /S /URI /URI (https://planex-app.digimarkdevelopers.live) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [488.83 507.40 570.00 517.40] /Border [0 0 0] /A << /S /URI /URI (https://sales.scintiacallflow.ai/) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [535.41 426.90 570.00 436.90] /Border [0 0 0] /A << /S /URI /URI (https://docsify.io/) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [516.51 346.40 570.00 356.40] /Border [0 0 0] /A << /S /URI /URI (https://mallshark.com) >> >>
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R /Annots [13 0 R 14 0 R 15 0 R 16 0 R 17 0 R] >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000129 00000 n 
+0000000226 00000 n 
+0000000328 00000 n 
+0000000433 00000 n 
+0000009273 00000 n 
+0000009427 00000 n 
+0000009601 00000 n 
+0000009756 00000 n 
+0000009914 00000 n 
+0000010096 00000 n 
+0000018719 00000 n 
+0000018869 00000 n 
+0000019038 00000 n 
+0000019198 00000 n 
+0000019344 00000 n 
+0000019492 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+19685
+%%EOF
